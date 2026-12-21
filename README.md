@@ -20,6 +20,12 @@ Tempat mencatat eksperimen tim di Honkai: Star Rail: komposisi apa yang dipakai,
 > Repo ini berisi **dokumentasi, ide, dan spesifikasi**. Implementasi kode menyusul
 > (lihat roadmap) - jadi jangan berharap bisa langsung dijalankan.
 
+## 📸 Preview
+
+![Preview Stellar Comp Lab](docs/preview-stellar-comp-lab.png)
+
+Ringkasan visual dari README.
+
 ## Rencana Fitur
 
 - Arsip komposisi tim (DPS, support, sustain)
